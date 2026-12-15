@@ -129,3 +129,14 @@ Las mediciones y el análisis de complejidad se encuentran en `RENDIMIENTO.md`.
 **Café Origen — Analítica de ventas v1.0**
 
 Proyecto desarrollado como parte de los retos de algoritmia de la semana.
+
+## Entregables de la Semana 1
+
+La entrega completa por días se encuentra en
+[`entregables/ENTREGABLES_SEMANA1.md`](entregables/ENTREGABLES_SEMANA1.md):
+
+- **Día 1 · v0.1:** reporte en PSeInt, indicadores, totales por ciudad,
+  ranking de productos y bitácora de casos borde.
+- **Día 2 · v0.2:** tabla de operaciones para varios tamaños de entrada e
+  informe de complejidad temporal y espacial (Big O).
+- **Día 3 · v1.0:** algoritmos optimizados en PSeInt y comparación antes/después.

@@ -1,5 +1,20 @@
 # Rendimiento del motor de analítica
 
+## Entrega v0.2 - tabla de operaciones por tamaño
+
+Los contadores siguientes provienen de `src/medir.js`:
+
+| Entradas n | Primera venta | Total vendido | Venta mayor | Total por ciudad |
+|---:|---:|---:|---:|---:|
+| 100 | 1 | 200 | 399 | 300 |
+| 1.000 | 1 | 2.000 | 3.999 | 3.000 |
+| 10.000 | 1 | 20.000 | 39.999 | 30.000 |
+| 100.000 | 1 | 200.000 | 399.999 | 300.000 |
+
+Las operaciones crecen linealmente. La comparación detallada por algoritmo y
+la equivalencia en Big O están documentadas en
+`entregables/dia2/informe_rendimiento.md`.
+
 Medí las funciones con un arreglo de 10.000 ventas creado por `generarVentas(10000)`. Los tiempos son la mediana de cinco ejecuciones, después de dos ejecuciones de calentamiento, en el mismo proceso de Node.js. Son orientativos: dependen del computador y de los datos aleatorios.
 
 Para las tres funciones instrumentadas, reporto operaciones (visitas + comparaciones) en lugar de tiempo. Todas las ventas generadas tienen cantidad entre 1 y 5. `p` representa la cantidad de productos distintos y `m` la cantidad de ventas que pasa el filtro.
